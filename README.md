@@ -1,9 +1,14 @@
-# DartsFlow
+DartsFlow
 
-Official binary release repository for DartsFlow.
+Turnajový systém pro šipky.
 
-This repository is used only as a customer download channel through GitHub Releases.
+🎯 Správa hráčů
+🏆 Turnaje
+📊 Statistiky
+🥇 Síň slávy
 
-Source code, project assets, installer sources, build scripts, backups, internal configuration and test data are not published here.
+Aktuální verze a stažení:
 
-Download the latest installer from Releases.
+https://github.com/rendilife/DartFlow/releases
+
+Developed by René Janků.
